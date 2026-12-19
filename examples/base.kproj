@@ -1,0 +1,126 @@
+{
+  "version": "3.0",
+  "items": [
+    {
+      "id": 1,
+      "kind": "plate",
+      "name": "底板平台",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        1
+      ],
+      "color": "#475569",
+      "visible": true,
+      "collision": true
+    },
+    {
+      "id": 2,
+      "kind": "stairs",
+      "name": "6级红楼梯",
+      "pos": [
+        0,
+        0.2,
+        0.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "color": "#E61414",
+      "visible": true,
+      "collision": true
+    },
+    {
+      "id": 3,
+      "kind": "pillar",
+      "name": "左霓虹立柱",
+      "pos": [
+        -3.2,
+        2.8,
+        0.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1.1
+      ],
+      "color": "#A3E635",
+      "visible": true,
+      "collision": true
+    },
+    {
+      "id": 4,
+      "kind": "pillar",
+      "name": "右霓虹立柱",
+      "pos": [
+        3.2,
+        2.8,
+        0.25
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1.1
+      ],
+      "color": "#A3E635",
+      "visible": true,
+      "collision": true
+    }
+  ],
+  "uv": {
+    "offset_u": -0.1,
+    "offset_v": 0.05,
+    "scale_u": 1.12,
+    "scale_v": 1.12,
+    "rotate_deg": 0
+  },
+  "texBase64": null,
+  "options": {
+    "resolution": 256,
+    "scale": "1.0",
+    "lod": "180",
+    "material": "wood",
+    "switches": [
+      true,
+      true,
+      true
+    ]
+  },
+  "native_map": {
+    "enabled": false,
+    "pos": [
+      0,
+      0,
+      10
+    ],
+    "yaw": 62,
+    "stream_radius": 245
+  }
+}
