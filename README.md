@@ -2,9 +2,13 @@
 
 English · [简体中文](README.zh-CN.md)　|　[Website](https://kaynex.club/) · [Releases](https://github.com/HuanyeK/KAYNEX-MOD-Studio/releases) · [Loader](https://github.com/HuanyeK/KAYNEX-MOD-Loader) · [SDK](https://github.com/HuanyeK/KAYNEX-MOD-SDK)
 
-**Studio 3.0 project preview** · Open the [landmark project](examples/base.kproj) in an existing copy of Studio 3.0. This release includes a sample project and screenshots. The standalone Windows editor is not included.
+**[Download Studio 3.0 for Windows x64](https://github.com/HuanyeK/KAYNEX-MOD-Studio/releases/tag/studio-3.0-win64)** · Extract the entire ZIP to a writable folder and run `KAYNEX-Studio.exe`. Requires .NET Framework 4.8, Edge WebView2 Runtime, Visual C++ v14 x64 runtime and WebGL2. No separate Python installation is needed.
+
+**Before downloading**　You can build scenes, import OBJ files, preview and save projects right away. Native model and map export requires compatible, separately authorized templates. The ZIP contains no templates, game files or in-game loader.
 
 Studio combines OBJ import, part editing, texture alignment and collision previews. The sample uses a platform, a staircase and two pillars. The screenshots below show a different, custom scene.
+
+On a PC with a compatible runtime already installed, the author built a ramp in Studio 3.0. A character walked up the slope and a car stopped against its vertical end. A vehicle jump was not tested.
 
 ## What changed in the tested build
 
@@ -37,7 +41,7 @@ Studio combines OBJ import, part editing, texture alignment and collision previe
 
 With Studio 3.0 and the example files, you can try the editing workflow without changing any game files.
 
-1. Save your work, open a fresh session and turn off automatic deployment.
+1. Save your work and locate the examples folder in the extracted ZIP.
 2. Open `base.kproj`. Look for a platform, a six-step staircase and two pillars. The preview should report **4 parts, 108 triangles and 9 collision boxes**.
 3. Change the color of one pillar. Switch between solid, wireframe and collision views to inspect the result.
 4. Save a copy under a new name and reopen it. Check the pillar color and placement settings.

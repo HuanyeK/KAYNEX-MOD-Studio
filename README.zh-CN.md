@@ -2,9 +2,13 @@
 
 [English](README.md) · 简体中文　|　[官网](https://kaynex.club/) · [Releases](https://github.com/HuanyeK/KAYNEX-MOD-Studio/releases) · [Loader](https://github.com/HuanyeK/KAYNEX-MOD-Loader) · [SDK](https://github.com/HuanyeK/KAYNEX-MOD-SDK)
 
-**Studio 3.0 示例工程预览** · 已有 Studio 3.0 的用户可打开[地标基地示例](examples/base.kproj)。本次发布提供示例工程与截图，暂未提供 Windows 独立编辑器。
+**[下载 Studio 3.0 Windows x64 版](https://github.com/HuanyeK/KAYNEX-MOD-Studio/releases/tag/studio-3.0-win64)** · 完整解压到可写目录，双击 `KAYNEX-Studio.exe`。需要 .NET Framework 4.8、Edge WebView2 运行时、Visual C++ v14 x64 运行库和 WebGL2。无需单独安装 Python。
+
+**下载前请注意**　可直接建模、导入 OBJ、预览和保存工程。原生模型和地图导出需要自行提供有权使用的兼容模板。压缩包不含模板、游戏或游戏内加载器。
 
 Studio 支持导入 OBJ、编辑零件、对齐贴图和预览碰撞盒。示例工程由底板、楼梯和两根立柱组成。下方截图展示的是另一份自定义场景。
+
+在已有兼容加载环境的测试机上，作者用 Studio 3.0 制作了斜坡。角色能沿坡面行走，车辆撞上斜坡高端的垂直面后停下。未测试驾车飞跃。
 
 ## 实测版本的改动
 
@@ -37,7 +41,7 @@ Studio 支持导入 OBJ、编辑零件、对齐贴图和预览碰撞盒。示例
 
 如果你已有 Studio 3.0 和示例文件，可以先完成一次不改动游戏文件的编辑测试。
 
-1. 保存当前作品，新建会话，关闭自动部署。
+1. 保存当前作品，打开解压目录中的 examples 文件夹。
 2. 打开 `base.kproj`。场景里应该有一块底板、六级楼梯和两根立柱。预览统计为 **4 个零件、108 个三角面、9 个碰撞盒**。
 3. 给其中一根立柱换个颜色，切换实体、线框和碰撞盒视图，看看它们是否对齐。
 4. 另存为新工程，再次打开，确认立柱颜色和放置设置都已保留。
